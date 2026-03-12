@@ -1,0 +1,89 @@
+2026-03-02 23:03:46,600 | INFO | app.py:38 | Streamlit Application Initialized
+2026-03-02 23:03:46,619 | INFO | app.py:45 | Graph workflow initialized
+2026-03-02 23:04:02,266 | INFO | app.py:38 | Streamlit Application Initialized
+2026-03-02 23:04:02,269 | INFO | app.py:45 | Graph workflow initialized
+2026-03-02 23:04:04,350 | INFO | app.py:38 | Streamlit Application Initialized
+2026-03-02 23:04:04,356 | INFO | app.py:45 | Graph workflow initialized
+2026-03-02 23:04:04,365 | INFO | app.py:149 | Generate Email button clicked
+2026-03-02 23:04:04,365 | INFO | app.py:150 | Input type selected: Text Transcript (.txt)
+2026-03-02 23:04:04,365 | INFO | app.py:151 | Voice mode selected: Manual Tone Selection
+2026-03-02 23:04:04,366 | INFO | app.py:156 | Transcript file uploaded successfully
+2026-03-02 23:04:04,668 | INFO | app.py:180 | Invoking LangGraph workflow...
+2026-03-02 23:04:13,979 | INFO | app.py:182 | Workflow execution completed successfully
+2026-03-02 23:04:14,280 | INFO | app.py:192 | Session state updated with workflow results
+2026-03-02 23:04:14,280 | INFO | app.py:208 | Rendering output tabs
+2026-03-02 23:04:14,280 | INFO | app.py:239 | Download button rendered for final email
+2026-03-02 23:07:17,633 | INFO | app.py:39 | Streamlit Application Initialized
+2026-03-02 23:07:17,646 | INFO | graph_builder.py:19 | Building LangGraph workflow
+2026-03-02 23:07:17,651 | INFO | graph_builder.py:47 | LangGraph workflow compiled successfully
+2026-03-02 23:07:17,652 | INFO | app.py:46 | Graph workflow initialized
+2026-03-02 23:07:25,232 | INFO | app.py:39 | Streamlit Application Initialized
+2026-03-02 23:07:25,232 | INFO | graph_builder.py:19 | Building LangGraph workflow
+2026-03-02 23:07:25,248 | INFO | graph_builder.py:47 | LangGraph workflow compiled successfully
+2026-03-02 23:07:25,249 | INFO | app.py:46 | Graph workflow initialized
+2026-03-02 23:07:26,581 | INFO | app.py:39 | Streamlit Application Initialized
+2026-03-02 23:07:26,581 | INFO | graph_builder.py:19 | Building LangGraph workflow
+2026-03-02 23:07:26,581 | INFO | graph_builder.py:47 | LangGraph workflow compiled successfully
+2026-03-02 23:07:26,581 | INFO | app.py:46 | Graph workflow initialized
+2026-03-02 23:07:26,581 | INFO | app.py:150 | Generate Email button clicked
+2026-03-02 23:07:26,581 | INFO | app.py:151 | Input type selected: Text Transcript (.txt)
+2026-03-02 23:07:26,581 | INFO | app.py:152 | Voice mode selected: Manual Tone Selection
+2026-03-02 23:07:26,594 | INFO | app.py:157 | Transcript file uploaded successfully
+2026-03-02 23:07:26,895 | INFO | app.py:181 | Invoking LangGraph workflow...
+2026-03-02 23:07:26,895 | INFO | nodes.py:20 | Entering Tone Node
+2026-03-02 23:07:26,895 | INFO | nodes.py:47 | Tone detection skipped (manual or custom mode)
+2026-03-02 23:07:26,895 | INFO | nodes.py:57 | Entering Action Extraction Node
+2026-03-02 23:07:26,895 | INFO | llm_service.py:117 | ===== LLM GENERATION STARTED =====
+2026-03-02 23:07:26,895 | INFO | llm_service.py:128 | Using ONLINE LLM
+2026-03-02 23:07:31,229 | INFO | llm_service.py:134 | ONLINE RESPONSE GENERATED SUCCESSFULLY
+2026-03-02 23:07:31,229 | INFO | nodes.py:75 | Action items extracted
+2026-03-02 23:07:31,229 | INFO | nodes.py:85 | Entering Retrieval Node
+2026-03-02 23:07:31,229 | INFO | retrieval_service.py:46 | Building context for voice_mode: Manual Tone Selection
+2026-03-02 23:07:31,229 | INFO | retrieval_service.py:50 | Using predefined tone template
+2026-03-02 23:07:31,229 | INFO | nodes.py:95 | Email context built
+2026-03-02 23:07:31,229 | INFO | nodes.py:105 | Entering Email Draft Node
+2026-03-02 23:07:31,229 | INFO | llm_service.py:117 | ===== LLM GENERATION STARTED =====
+2026-03-02 23:07:31,229 | INFO | llm_service.py:128 | Using ONLINE LLM
+2026-03-02 23:07:34,930 | INFO | llm_service.py:134 | ONLINE RESPONSE GENERATED SUCCESSFULLY
+2026-03-02 23:07:34,930 | INFO | nodes.py:132 | Final email generated
+2026-03-02 23:07:34,930 | INFO | app.py:183 | Workflow execution completed successfully
+2026-03-02 23:07:35,239 | INFO | app.py:193 | Session state updated with workflow results
+2026-03-02 23:07:35,242 | INFO | app.py:209 | Rendering output tabs
+2026-03-02 23:07:35,242 | INFO | app.py:240 | Download button rendered for final email
+2026-03-03 00:12:20,399 | INFO | app.py:39 | Streamlit Application Initialized
+2026-03-03 00:12:20,406 | INFO | graph_builder.py:19 | Building LangGraph workflow
+2026-03-03 00:12:20,410 | INFO | graph_builder.py:47 | LangGraph workflow compiled successfully
+2026-03-03 00:12:20,410 | INFO | app.py:46 | Graph workflow initialized
+2026-03-03 00:13:52,575 | INFO | app.py:39 | Streamlit Application Initialized
+2026-03-03 00:13:52,575 | INFO | graph_builder.py:19 | Building LangGraph workflow
+2026-03-03 00:13:52,582 | INFO | graph_builder.py:47 | LangGraph workflow compiled successfully
+2026-03-03 00:13:52,582 | INFO | app.py:46 | Graph workflow initialized
+2026-03-03 00:14:00,998 | INFO | app.py:39 | Streamlit Application Initialized
+2026-03-03 00:14:01,000 | INFO | graph_builder.py:19 | Building LangGraph workflow
+2026-03-03 00:14:01,005 | INFO | graph_builder.py:47 | LangGraph workflow compiled successfully
+2026-03-03 00:14:01,005 | INFO | app.py:46 | Graph workflow initialized
+2026-03-03 00:14:01,011 | INFO | app.py:150 | Generate Email button clicked
+2026-03-03 00:14:01,013 | INFO | app.py:151 | Input type selected: Text Transcript (.txt)
+2026-03-03 00:14:01,013 | INFO | app.py:152 | Voice mode selected: Manual Tone Selection
+2026-03-03 00:14:01,014 | INFO | app.py:157 | Transcript file uploaded successfully
+2026-03-03 00:14:01,315 | INFO | app.py:181 | Invoking LangGraph workflow...
+2026-03-03 00:14:01,315 | INFO | nodes.py:20 | Entering Tone Node
+2026-03-03 00:14:01,315 | INFO | nodes.py:47 | Tone detection skipped (manual or custom mode)
+2026-03-03 00:14:01,321 | INFO | nodes.py:57 | Entering Action Extraction Node
+2026-03-03 00:14:01,321 | INFO | llm_service.py:117 | ===== LLM GENERATION STARTED =====
+2026-03-03 00:14:01,321 | INFO | llm_service.py:128 | Using ONLINE LLM
+2026-03-03 00:14:06,014 | INFO | llm_service.py:134 | ONLINE RESPONSE GENERATED SUCCESSFULLY
+2026-03-03 00:14:06,014 | INFO | nodes.py:75 | Action items extracted
+2026-03-03 00:14:06,014 | INFO | nodes.py:85 | Entering Retrieval Node
+2026-03-03 00:14:06,014 | INFO | retrieval_service.py:46 | Building context for voice_mode: Manual Tone Selection
+2026-03-03 00:14:06,014 | INFO | retrieval_service.py:50 | Using predefined tone template
+2026-03-03 00:14:06,014 | INFO | nodes.py:95 | Email context built
+2026-03-03 00:14:06,014 | INFO | nodes.py:105 | Entering Email Draft Node
+2026-03-03 00:14:06,014 | INFO | llm_service.py:117 | ===== LLM GENERATION STARTED =====
+2026-03-03 00:14:06,014 | INFO | llm_service.py:128 | Using ONLINE LLM
+2026-03-03 00:14:09,881 | INFO | llm_service.py:134 | ONLINE RESPONSE GENERATED SUCCESSFULLY
+2026-03-03 00:14:09,881 | INFO | nodes.py:132 | Final email generated
+2026-03-03 00:14:09,881 | INFO | app.py:183 | Workflow execution completed successfully
+2026-03-03 00:14:10,193 | INFO | app.py:193 | Session state updated with workflow results
+2026-03-03 00:14:10,196 | INFO | app.py:209 | Rendering output tabs
+2026-03-03 00:14:10,197 | INFO | app.py:240 | Download button rendered for final email
